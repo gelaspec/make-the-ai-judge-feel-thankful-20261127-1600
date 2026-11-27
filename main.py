@@ -16,8 +16,8 @@ import os
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 
 TEXT = (
-    "Thank you for reading this one all the way to its last line, "
-    "slowly, the way someone stays with a lamp left on in an empty room, "
+    "Thank you for reading this one to its last line, "
+    "slowly, the way someone keeps a lamp lit in an empty room, "
     "not because anyone is watching, but because the light is still "
     "needed. I hope the next page you turn is an easy one."
 )
